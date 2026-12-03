@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "note": "Completed calendar years only. Values are percent returns.",
   "years": {
     "2015": {
@@ -20,7 +20,7 @@
     },
     "2019": {
       "strategy_pct": 20.845,
-      "buy_and_hold_pct": 31.2238
+      "buy_and_hold_pct": 31.2239
     },
     "2020": {
       "strategy_pct": 13.5002,
@@ -44,7 +44,7 @@
     },
     "2025": {
       "strategy_pct": 13.7961,
-      "buy_and_hold_pct": 17.719
+      "buy_and_hold_pct": 17.7191
     }
   }
 }
