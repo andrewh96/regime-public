@@ -26,13 +26,13 @@
     "median_ret_per_trip_pct": 0.0094
   },
   "buy_and_hold": {
-    "cagr_pct": 13.1593,
+    "cagr_pct": 13.1582,
     "ann_vol_pct": 17.4574,
     "max_drawdown_pct": -33.7173,
     "calmar": 0.3903,
     "sharpe": 0.7971,
-    "sortino": 0.9794,
-    "skewness": -0.3,
+    "sortino": 0.9793,
+    "skewness": -0.2999,
     "excess_kurtosis": 13.8115
   }
 }
