@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "n_trades": 130,
   "trades": [
     {
@@ -1033,6 +1033,14 @@
       "return_pct": 0.0164,
       "hold_days": 1,
       "result": "win"
+    },
+    {
+      "trade": 130,
+      "entry_date": "2026-12-02",
+      "exit_date": "2026-12-11",
+      "return_pct": -4.1125,
+      "hold_days": 7,
+      "result": "loss"
     }
   ]
 }
