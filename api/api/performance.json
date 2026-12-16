@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-14",
   "oos_start": "2014-07-29",
-  "oos_end": "2026-12-15",
+  "oos_end": "2026-12-14",
   "strategy": {
-    "cagr_pct": 8.8979,
-    "ann_vol_pct": 10.8345,
+    "cagr_pct": 8.8985,
+    "ann_vol_pct": 10.8362,
     "max_drawdown_pct": -16.7963,
     "calmar": 0.5298,
     "sharpe": 0.8427,
-    "sortino": 0.9142,
+    "sortino": 0.9143,
     "skewness": -0.7317,
-    "excess_kurtosis": 9.4438,
-    "exposure_long_pct": 75.1846,
-    "exposure_tbill_pct": 24.8154,
+    "excess_kurtosis": 9.4398,
+    "exposure_long_pct": 75.2087,
+    "exposure_tbill_pct": 24.7913,
     "n_trades": 130,
-    "trips_per_year": 10.5003,
+    "trips_per_year": 10.5027,
     "mean_days_between": 6.0,
     "mean_hold_days": 18.0,
     "median_hold_days": 4.0,
@@ -26,13 +26,13 @@
     "median_ret_per_trip_pct": 0.0094
   },
   "buy_and_hold": {
-    "cagr_pct": 12.5565,
-    "ann_vol_pct": 17.4676,
+    "cagr_pct": 12.5941,
+    "ann_vol_pct": 17.47,
     "max_drawdown_pct": -33.7173,
-    "calmar": 0.3724,
-    "sharpe": 0.7662,
-    "sortino": 0.9412,
-    "skewness": -0.3009,
-    "excess_kurtosis": 13.746
+    "calmar": 0.3735,
+    "sharpe": 0.7681,
+    "sortino": 0.9434,
+    "skewness": -0.3012,
+    "excess_kurtosis": 13.7425
   }
 }
