@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-22",
-  "date": "2026-12-22",
+  "last_updated": "2026-12-23",
+  "date": "2026-12-23",
   "state": 1,
   "state_label": "long",
-  "signal": "flat",
-  "confidence": 0.6659,
+  "signal": "long",
+  "confidence": 0.8923,
   "note": "Signal applies to next trading day open."
 }
